@@ -1,4 +1,4 @@
-# CLIENT-PROJECT  
+# DATA SCIENCE CLIENT-PROJECT  
 
 
 # 🏦 Bank GoodCredit – Credit Risk Prediction & Customer Creditworthiness Analysis
